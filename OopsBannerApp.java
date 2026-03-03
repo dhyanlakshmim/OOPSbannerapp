@@ -1,20 +1,13 @@
-public class OopsBannerApp {
-        public static void main(String[] args) {
+public class OopsBannerApp{
+    public static void main(String[] args) {
 
-        // Store banner lines in a String array
-        String[] banner = {
-            " **    **    **    ** ",
-            "*     *  *     *  *     *  *      ",
-            "*     *  *     *  *     *  *      ",
-            "*     *  *     *  **    *** ",
-            "*     *  *     *  *               *",
-            "*     *  *     *  *               *",
-            " **    **    *         *** "
-        };
-
-        // Print using enhanced for-loop
-        for (String line : banner) {
-            System.out.println(line);
-        }
+        // Using String.join to join parts with space
+        System.out.println(String.join(" ", "   ***   ", " ***** "));
+        System.out.println(String.join(" ", " **   ** ", " **     "));
+        System.out.println(String.join(" ", " **   ** ", " **     "));
+        System.out.println(String.join(" ", " **   ** ", " *****  "));
+        System.out.println(String.join(" ", " **   ** ", "     ** "));
+        System.out.println(String.join(" ", " **   ** ", "     ** "));
+        System.out.println(String.join(" ", "   ***   ", " *****  "));
     }
 }
